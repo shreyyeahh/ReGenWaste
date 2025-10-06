@@ -1,0 +1,10 @@
+# Python Virtual Environment folder (Crucial for portability)
+venv/
+.venv/
+.conda/
+__pycache__/
+
+# Environment variable files (contains API keys)
+.env
+*.env
+.secrets/
