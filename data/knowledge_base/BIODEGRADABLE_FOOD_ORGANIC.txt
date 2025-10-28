@@ -1,0 +1,15 @@
+Organic Waste and Compostable Materials. Includes fruit and vegetable scraps, eggshells, coffee grounds, tea bags, yard waste (leaves, grass clippings), and clean wood chips. This category is primarily focused on food waste suitable for composting.
+EXCLUSIONS: Meat, bones, dairy products, human or pet waste, and oil/grease are generally excluded from municipal food scrap programs and should not be composted at home.
+
+
+BEST_PRACTICE: Collect organic waste in a dedicated bin, usually lined with a certified compostable bag.
+DISPOSAL: Check local municipal guidelines regarding the disposal of compostable plastics (utensils, bags), as not all facilities can process them quickly. Place all approved food waste into the green bin or designated compost container.
+YARD_WASTE: Should often be collected separately from food scraps or composted in a different backyard container.
+
+
+DIY_HOME_COMPOST: Set up a backyard bin. Layer "Greens" (nitrogen-rich: food scraps, grass clippings) with "Browns" (carbon-rich: dry leaves, shredded cardboard) to create nutrient-rich soil.
+DIY_GARDEN_FERTILIZER: Dried, crushed eggshells and used coffee grounds can be buried directly in garden soil to provide nutrients and slightly alter soil pH.
+DIY_PEST_BARRIER: Crushed eggshells can be spread around the base of plants to deter slugs and snails.
+
+
+Never add oil, grease, meat, or human/pet waste to food scrap compost, as these attract pests and slow decomposition. Ensure no plastic or metal enters the organic waste stream.
